@@ -1,0 +1,1 @@
+- [Padroes VOD gameplay](padroes_vod_gameplay.md) — coop e lotes GTA VI: poucos passam, alucinacao/NPC, curto corta punchline; nota cheia so ao melhor recorte

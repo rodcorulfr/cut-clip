@@ -1,0 +1,2 @@
+- [Chat do replay da Kick](project_kick_chat_replay.md) — endpoint existe, 5 s por chamada, WAF bloqueia varredura em massa
+- [Transcricao completa](project_transcricao_completa.md) - custo do Whisper na live inteira e onde fica o E8

@@ -1,0 +1,25 @@
+.runtime/
+dados/
+*.zip
+
+# Binarios e atalhos locais (CutClip.exe e compilado de launcher/CutClipLauncher.cs)
+CutClip.exe
+*.lnk
+pasta-dados.txt
+
+# Segredos e configuracao local
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Midia e bancos gerados
+*.sqlite
+*.sqlite-*
+*.mp4
+*.webm
+*.ts
+!src/**/*.ts
+*.log
+node_modules/

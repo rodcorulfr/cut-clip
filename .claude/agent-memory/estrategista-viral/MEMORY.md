@@ -1,0 +1,1 @@
+- [VOD de jogo](project_vod_jogo.md) — volume perde eventos de jogo; 19 trechos-ouro do @Clipadone para recall (D8/E8)
